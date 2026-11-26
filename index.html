@@ -46,18 +46,43 @@
       "url": "https://civicum.fr",
       "name": "Civicum",
       "inLanguage": "fr",
-      "publisher": { "@id": "https://civicum.fr/#organisation" }
+      "publisher": {
+        "@id": "https://civicum.fr/#organisation"
+      }
     },
     {
       "@type": "Course",
       "name": "Préparation à l'examen civique français",
       "description": "Cours structurés par thématique, séries de questions par niveau (CSP, carte de résident, naturalisation) et examen blanc chronométré de 40 questions en 45 minutes.",
-      "provider": { "@id": "https://civicum.fr/#organisation" },
+      "provider": {
+        "@id": "https://civicum.fr/#organisation"
+      },
       "inLanguage": "fr",
       "offers": [
-        { "@type": "Offer", "name": "Accès 10 jours", "price": "10.00", "priceCurrency": "EUR", "category": "Abonnement", "url": "https://civicum.fr/" },
-        { "@type": "Offer", "name": "Accès 1 mois", "price": "20.00", "priceCurrency": "EUR", "category": "Abonnement", "url": "https://civicum.fr/" },
-        { "@type": "Offer", "name": "Full pack 6 mois", "price": "50.00", "priceCurrency": "EUR", "category": "Abonnement", "url": "https://civicum.fr/" }
+        {
+          "@type": "Offer",
+          "name": "Accès 10 jours",
+          "price": "10.00",
+          "priceCurrency": "EUR",
+          "category": "Abonnement",
+          "url": "https://civicum.fr/"
+        },
+        {
+          "@type": "Offer",
+          "name": "Accès 1 mois",
+          "price": "20.00",
+          "priceCurrency": "EUR",
+          "category": "Abonnement",
+          "url": "https://civicum.fr/"
+        },
+        {
+          "@type": "Offer",
+          "name": "Full pack 6 mois",
+          "price": "50.00",
+          "priceCurrency": "EUR",
+          "category": "Abonnement",
+          "url": "https://civicum.fr/"
+        }
       ],
       "hasCourseInstance": {
         "@type": "CourseInstance",
@@ -69,29 +94,44 @@
       "@type": "Course",
       "name": "Test de niveau de français A1 à C2 — format TCF Tout public",
       "description": "Trois séries d'entraînement au format des épreuves de compréhension du TCF Tout public : compréhension orale, maîtrise des structures de la langue, compréhension écrite, avec estimation du niveau CECRL.",
-      "provider": { "@id": "https://civicum.fr/#organisation" },
+      "provider": {
+        "@id": "https://civicum.fr/#organisation"
+      },
       "inLanguage": "fr",
       "url": "https://civicum.fr/tcf-tout-public.html",
-      "hasCourseInstance": { "@type": "CourseInstance", "courseMode": "online" }
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": "online"
+      }
     },
     {
       "@type": "Course",
       "name": "Préparation au TCF IRN niveau B2",
       "description": "Entraînement aux quatre épreuves du TCF IRN au niveau B2, exigé pour la naturalisation depuis le 1er janvier 2026.",
-      "provider": { "@id": "https://civicum.fr/#organisation" },
+      "provider": {
+        "@id": "https://civicum.fr/#organisation"
+      },
       "inLanguage": "fr",
       "url": "https://civicum.fr/tcf-b2.html",
-      "hasCourseInstance": { "@type": "CourseInstance", "courseMode": "online" }
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": "online"
+      }
     },
     {
       "@type": "Course",
       "name": "Formation de français langue étrangère (FLE) A1 à B2",
       "description": "Formation de français langue étrangère de A1 à B2, en ligne ou en petit groupe, avec entretien de positionnement et devis personnalisé.",
-      "provider": { "@id": "https://civicum.fr/#organisation" },
+      "provider": {
+        "@id": "https://civicum.fr/#organisation"
+      },
       "inLanguage": "fr",
       "hasCourseInstance": {
         "@type": "CourseInstance",
-        "courseMode": ["online", "onsite"]
+        "courseMode": [
+          "online",
+          "onsite"
+        ]
       }
     },
     {
@@ -101,39 +141,334 @@
         {
           "@type": "Question",
           "name": "Civicum organise-t-il l'examen civique officiel ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Non. Civicum est un service privé de préparation. L'examen civique officiel est uniquement organisé par l'État, dans le cadre du Contrat d'Intégration Républicaine. Civicum aide à s'y préparer mais ne l'organise pas et n'est pas mandaté par l'administration." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Civicum est un service privé de préparation. L'examen civique est organisé par l'État, dans le cadre du contrat d'intégration républicaine, et passé dans un centre agréé. Nous vous entraînons à le réussir, nous ne le faisons pas passer."
+          }
         },
         {
           "@type": "Question",
           "name": "Civicum délivre-t-il l'attestation de réussite ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Non. Seul l'État peut délivrer l'attestation de réussite à l'examen civique. Civicum prépare à l'examen ; l'attestation officielle est remise par l'organisme agréé qui fait passer l'épreuve." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Seul l'État délivre l'attestation de réussite à l'examen civique, et seul France Éducation international délivre l'attestation du TCF. Ce que vous obtenez chez nous, c'est de l'entraînement et un suivi de votre progression — pas un titre opposable à l'administration."
+          }
         },
         {
           "@type": "Question",
-          "name": "Quel niveau de français faut-il selon la démarche ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Depuis le 1er janvier 2026 : niveau A2 pour une première carte de séjour pluriannuelle, B1 pour une première carte de résident, et B2 pour la naturalisation. Ces exigences sont cumulatives avec la réussite de l'examen civique." }
+          "name": "Civicum est-il lié à l'administration ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non, en aucune façon. Civicum est une entreprise indépendante, sans mandat ni agrément de l'État. Les mentions légales complètes — raison sociale, SIRET, adresse — figurent dans les conditions générales."
+          }
         },
         {
           "@type": "Question",
-          "name": "Comment se déroule l'examen civique ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "L'examen civique est un QCM de 40 questions à passer en 45 minutes, sur support numérique, dans un centre agréé. Le seuil de réussite est de 80 %, soit 32 bonnes réponses sur 40. En cas d'échec, l'épreuve peut être repassée." }
+          "name": "Puis-je essayer avant de payer ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Le test gratuit reprend les conditions de l'examen : 40 questions en 45 minutes. Il ne demande aucun compte, et le résultat détaillé par thématique vous est envoyé à la fin."
+          }
         },
         {
           "@type": "Question",
-          "name": "Que contient l'abonnement Civicum ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "L'abonnement donne accès aux cours structurés par thématique, aux séries de questions adaptées au niveau visé (CSP, carte de résident, naturalisation), à l'examen blanc chronométré de 40 questions en 45 minutes, au jeu Portraits et Symboles, et au tableau de bord de progression." }
+          "name": "À qui s'adresse Civicum ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aux personnes qui préparent une carte de séjour pluriannuelle, une carte de résident ou une naturalisation, et qui ont besoin de travailler l'examen civique, le français, ou les deux. Le contenu suppose que vous savez lire le français courant ; pour un niveau débutant, la formation accompagnée est plus adaptée."
+          }
         },
         {
           "@type": "Question",
-          "name": "Puis-je m'entraîner gratuitement avant de m'abonner ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Oui. Un test gratuit de 40 questions est accessible sans créer de compte, dans les conditions de l'examen officiel. Le résultat détaillé par thématique est envoyé à la fin du test." }
+          "name": "Comment les cours de l'examen civique sont-ils organisés ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Par thématique — institutions, histoire, valeurs de la République, vie quotidienne — et par démarche. Vous choisissez d'abord votre situation (carte de séjour, carte de résident, naturalisation) et vous ne voyez que les questions qui la concernent."
+          }
         },
         {
           "@type": "Question",
-          "name": "Quand mon accès est-il activé après paiement ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "L'accès est activé immédiatement et automatiquement après confirmation du paiement par Stripe. Il suffit de se reconnecter sur civicum.fr avec son e-mail et son mot de passe." }
+          "name": "Qu'est-ce que l'examen blanc ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La reproduction des conditions réelles : 40 questions tirées au sort, 45 minutes au chronomètre, et le seuil officiel de 32 bonnes réponses. À la fin, le détail de vos erreurs thématique par thématique."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qu'est-ce que « Portraits et Symboles » ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un exercice de reconnaissance : figures historiques, emblèmes, monuments, devises. C'est la partie de l'examen qui se joue à la mémoire visuelle, et celle qui se travaille le plus vite."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vos questions sont-elles les vraies questions de l'examen ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non, et personne ne peut sérieusement le prétendre : la banque officielle n'est pas publique. Nos questions sont écrites par nous, au format de l'épreuve et sur le même programme. C'est le format et le programme qu'on reproduit, jamais les sujets."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qu'est-ce que le test de niveau A1 → C2 ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Trois séries au format des épreuves de compréhension du TCF Tout public : compréhension orale, structures de la langue, compréhension écrite. À la fin, une estimation de votre niveau, épreuve par épreuve, avec un corrigé commenté. C'est le bon point de départ si vous ne savez pas où vous en êtes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Que contient le parcours de grammaire ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Trois parcours — A2, B1 et B2 — de vingt chapitres chacun, soit soixante au total. Chaque chapitre demande environ vingt minutes : la règle avec son piège, sept exemples commentés, un dialogue lu à voix haute, des exercices corrigés immédiatement et un sujet d'expression écrite avec modèle."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelle différence entre les grammaires A2, B1 et B2 ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A2 pose les bases : présent, articles, quantité, comparaison, passé composé. B1 apprend à raconter et à relier : imparfait, futur, pronoms, relatifs, subjonctif, discours rapporté. B2 travaille la nuance et l'argumentation : subjonctif nuancé, voix passive, nominalisation, registres de langue, connecteurs. Vous pouvez passer de l'un à l'autre à tout moment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qu'est-ce que la préparation TCF IRN B2 ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le test exigé pour la naturalisation, dans son format réel : quatre épreuves, sans exercice de grammaire isolé. Documents d'entraînement originaux, corrigés commentés, et des tâches de production écrite et orale."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Les documents audio sont-ils de vrais sujets du TCF ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Le TCF est conçu et délivré par France Éducation international, et ses sujets ne sont pas reproductibles. Nos documents sont écrits par nous et respectent le format de l'épreuve : même typologie, même nombre d'items, même minutage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Proposez-vous une formation en présentiel ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, une journée intensive de préparation à l'examen civique à Paris, de 9h à 17h, en groupe de 4 à 10 personnes, à 80 €. Le détail et les prochaines dates sont dans la rubrique Formations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Proposez-vous un accompagnement individuel en français ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, un parcours FLE encadré de A1 à B2, construit sur les situations de la vie courante. Le volume d'heures dépend de votre niveau de départ, donc le tarif se fait sur devis après un entretien de positionnement. Écrivez-nous à contact@civicum.fr."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le contenu est-il mis à jour ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Les questions suivent les évolutions du programme officiel, et les parcours s'étoffent régulièrement. Les mises à jour sont comprises dans votre abonnement en cours, sans supplément."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Y a-t-il une reconduction automatique ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. C'est un paiement unique pour une durée déterminée. Rien n'est prélevé ensuite, et vous n'avez aucune résiliation à faire : à l'échéance, l'accès se ferme, simplement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quels moyens de paiement acceptez-vous ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La carte bancaire, par l'intermédiaire de Stripe. Le paiement se fait sur la page sécurisée de Stripe : Civicum ne voit jamais votre numéro de carte et n'en conserve aucune trace."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puis-je obtenir une facture ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Écrivez-nous à contact@civicum.fr depuis l'adresse de votre compte, en précisant le nom à faire figurer dessus."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puis-je être remboursé ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non, une fois l'accès activé. En souscrivant, vous demandez que le service commence immédiatement et vous renoncez de ce fait à votre droit de rétractation, comme le permet le code de la consommation pour un contenu numérique. En cas d'erreur technique de notre part, écrivez-nous : nous régularisons. Le détail figure dans les conditions générales."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Que se passe-t-il à la fin de mon abonnement ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "L'accès au contenu se ferme à la date d'échéance. Votre compte et votre progression sont conservés : si vous reprenez un abonnement plus tard, vous retrouvez tout où vous l'aviez laissé."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puis-je prolonger mon abonnement avant qu'il expire ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Reprenez simplement une formule : la nouvelle durée s'ajoute à ce qu'il vous reste, elle ne le remplace pas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment créer un compte ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depuis le bouton « Créer mon compte », avec une adresse e-mail et un mot de passe. La création est gratuite et sans engagement : elle ne déclenche aucun paiement et ne donne pas accès au contenu tant que vous n'avez pas choisi une formule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "J'ai payé mais je n'ai pas accès au contenu",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "L'activation est automatique dès que Stripe confirme le paiement. Si le contenu reste verrouillé, déconnectez-vous puis reconnectez-vous : c'est ce qui rafraîchit vos droits dans l'application. Si cela ne suffit pas, écrivez-nous à contact@civicum.fr avec l'adresse de votre compte — nous débloquons manuellement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "J'ai oublié mon mot de passe",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Utilisez le lien « Mot de passe oublié » sur la page de connexion : un message de réinitialisation part vers votre adresse. Pensez à regarder dans les courriers indésirables, c'est là qu'il atterrit le plus souvent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puis-je changer l'adresse e-mail de mon compte ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, écrivez-nous depuis l'adresse actuelle en indiquant la nouvelle. Nous faisons le changement sans que vous perdiez votre progression ni votre abonnement en cours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puis-je utiliser mon compte sur plusieurs appareils ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, sur votre ordinateur, votre tablette et votre téléphone. Un compte correspond en revanche à une seule personne : le partage entre plusieurs utilisateurs n'est pas autorisé et peut entraîner la fermeture de l'accès."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment supprimer mon compte ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Écrivez-nous à contact@civicum.fr depuis l'adresse concernée. La suppression est définitive et n'ouvre pas droit au remboursement d'un abonnement en cours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sur quels appareils cela fonctionne-t-il ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sur tout appareil doté d'un navigateur récent — ordinateur, tablette, téléphone. Il n'y a rien à installer : tout se passe sur le site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Je n'entends pas les dialogues ni les documents audio",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les voix sont produites par votre appareil lui-même, pas par un fichier téléchargé : si aucune voix française n'y est installée, le son ne part pas. Vérifiez d'abord le volume et le mode silencieux. Quand la lecture échoue, la transcription s'affiche automatiquement pour que l'exercice reste faisable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ma progression de grammaire a disparu",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La progression des parcours de grammaire est enregistrée dans le navigateur de l'appareil. Elle ne suit donc pas d'un téléphone à un ordinateur, et elle est perdue si vous videz les données du navigateur ou si vous naviguez en mode privé. La progression de l'examen civique, elle, est attachée à votre compte et vous suit partout."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le contenu ne s'affiche pas alors que je suis abonné",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Essayez dans cet ordre : déconnexion puis reconnexion, rechargement de la page, puis un autre navigateur. Si le message indique que votre accès a expiré alors que ce n'est pas le cas, écrivez-nous avec l'adresse de votre compte."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puis-je travailler hors connexion ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Le contenu est chargé à la demande, et une connexion est nécessaire pour y accéder comme pour enregistrer votre progression."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelles données conservez-vous sur moi ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Votre adresse e-mail, l'état de votre abonnement et votre progression. Les paiements sont traités par Stripe, qui conserve seul les données bancaires. Le détail figure dans les conditions générales."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment ne plus recevoir vos e-mails ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chaque message contient un lien de désinscription en bas. Vous pouvez aussi nous écrire : nous retirons votre adresse des envois tout en gardant votre compte actif."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment exercer mes droits sur mes données ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Écrivez à contact@civicum.fr depuis l'adresse de votre compte pour demander l'accès, la rectification ou la suppression de vos données. Nous répondons dans un délai d'un mois."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quel niveau de français est exigé pour ma démarche ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depuis le 1er janvier 2026, le cadre général est : A2 pour une première carte de séjour pluriannuelle, B1 pour une première carte de résident, B2 pour la naturalisation — en plus de l'examen civique. Votre situation personnelle peut comporter des exceptions que nous ne sommes pas en mesure d'apprécier : l'information qui fait foi est celle de service-public.fr et de l'administration qui instruit votre dossier."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Où et comment passer l'examen civique ou le TCF ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pas chez nous : nous préparons, nous ne faisons pas passer. L'examen civique se passe dans un centre agréé par l'État, le TCF dans un centre habilité par France Éducation international. Les listes de centres et les modalités d'inscription sont publiées par ces organismes."
+          }
         }
       ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://civicum.fr/#presentation-video",
+      "name": "Civicum en une minute",
+      "description": "Présentation de la préparation Civicum : les questions d'examen civique par niveau et par thème, le test qui situe le français de A1 à C2, les soixante chapitres de grammaire A2, B1 et B2, et la préparation au TCF IRN B2.",
+      "transcript": "Vous préparez l'examen civique, ou le TCF ? Civicum réunit tout au même endroit : le civique, le français, et votre bilan. Plus de 650 QCM d'examen civique, par niveau et par thème, avec un examen blanc chronométré. Testez d'abord votre niveau de français, de A1 à C2, avec trois séries au format du TCF. Puis travaillez la grammaire sur trois parcours : A2, B1 et B2, de vingt chapitres chacun. Chaque chapitre : la règle, des exemples, un dialogue, des exercices corrigés tout de suite, et une production écrite. Vous suivez votre progression, chapitre après chapitre. Pour la naturalisation, préparez le TCF IRN B2, dans son format réel. Compréhension orale, compréhension écrite : des épreuves chronométrées, au format du TCF. Civicum. Rendez-vous sur civicum.fr",
+      "thumbnailUrl": "https://civicum.fr/media/civicum-presentation.jpg",
+      "contentUrl": "https://civicum.fr/media/civicum-presentation.mp4",
+      "uploadDate": "2026-11-26",
+      "duration": "PT59S",
+      "inLanguage": "fr",
+      "isFamilyFriendly": true,
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Civicum",
+        "url": "https://civicum.fr"
+      }
     }
   ]
 }
@@ -815,6 +1150,98 @@ footer { background: var(--ink); color: rgba(250,249,246,.6); padding: 40px 0; f
 .foot-titre { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: rgba(250,249,246,.35); font-weight: 700; margin-bottom: 2px; }
 .foot-rubriques a { color: rgba(250,249,246,.55); font-size: 13px; transition: color .15s; }
 .foot-rubriques a:hover { color: var(--white); }
+
+/* ── PRÉSENTATION VIDÉO ─────────────────────────── */
+.ac-video { background: var(--surface-2); border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line); }
+.ac-video-in { display: grid; grid-template-columns: 1fr auto; gap: 56px; align-items: center; }
+.ac-video h2 { font-family: var(--serif); font-weight: 400;
+  font-size: clamp(23px, 3.2vw, 33px); line-height: 1.18; margin: 0 0 14px; color: var(--navy); }
+.ac-video p { font-size: 15.5px; line-height: 1.72; color: var(--muted);
+  margin: 0 0 20px; max-width: 34em; }
+.ac-video ul { list-style: none; padding: 0; margin: 0 0 24px; }
+.ac-video li { position: relative; padding-left: 22px; font-size: 15px;
+  line-height: 1.6; color: var(--ink-60); margin-bottom: 9px; }
+.ac-video li:before { content: ''; position: absolute; left: 0; top: 9px;
+  width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
+.ac-video-cadre { width: 318px; max-width: 100%; }
+.ac-video-cadre video { display: block; width: 100%; aspect-ratio: 9 / 16;
+  border-radius: 18px; background: var(--navy); border: 1px solid var(--line-md);
+  box-shadow: 0 16px 48px rgba(15,27,45,.14); }
+.ac-video-leg { font-size: 12.5px; color: var(--muted); text-align: center;
+  margin-top: 11px; letter-spacing: .01em; }
+.ac-video-trans { margin-top: 12px; background: none; border: 0; padding: 0;
+  box-shadow: none; }
+.ac-video-trans:hover { box-shadow: none; }
+.ac-video-trans summary { font-size: 13px; color: var(--muted); font-weight: 500;
+  justify-content: center; gap: 7px; }
+.ac-video-trans summary::after { font-size: 15px; }
+.ac-video-trans ol { margin: 12px 0 0; padding-left: 20px; }
+.ac-video-trans li { font-size: 13.5px; line-height: 1.6; color: var(--ink-60);
+  margin-bottom: 7px; }
+@media (max-width: 860px) {
+  .ac-video-in { grid-template-columns: 1fr; gap: 30px; }
+  .ac-video-cadre { width: 290px; margin: 0 auto; }
+  .ac-video p, .ac-video ul { max-width: none; }
+}
+
+/* ── FAQ CHERCHABLE ──────────────────────────────── */
+.faq-outil{position:sticky;top:0;z-index:5;background:var(--surface-2);
+  padding:14px 0 12px;margin-bottom:4px;border-bottom:1px solid var(--line)}
+.faq-champ{position:relative}
+.faq-champ input{width:100%;box-sizing:border-box;padding:14px 44px 14px 44px;
+  border:1px solid var(--border-md);border-radius:var(--r);background:var(--surface);
+  font:inherit;font-size:15px;color:var(--navy);transition:border-color .15s,box-shadow .15s}
+.faq-champ input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-bg)}
+.faq-champ input::placeholder{color:var(--muted)}
+.faq-champ input::-webkit-search-cancel-button,
+.faq-champ input::-webkit-search-decoration{-webkit-appearance:none;appearance:none}
+.faq-loupe{position:absolute;left:15px;top:50%;transform:translateY(-50%);
+  width:17px;height:17px;opacity:.45;pointer-events:none}
+.faq-vider{position:absolute;right:8px;top:50%;transform:translateY(-50%);
+  border:0;background:none;cursor:pointer;color:var(--muted);font-size:21px;
+  line-height:1;padding:6px 9px;border-radius:var(--r-sm)}
+.faq-vider:hover{color:var(--navy);background:var(--surface-2)}
+.faq-vider[hidden]{display:none}
+.faq-filtres{display:flex;flex-wrap:wrap;gap:7px;margin-top:11px}
+.faq-filtre{border:1px solid var(--border-md);background:var(--surface);color:var(--ink-60);
+  border-radius:999px;padding:6px 13px;font:inherit;font-size:13px;cursor:pointer;
+  transition:all .15s;white-space:nowrap}
+.faq-filtre:hover{border-color:var(--gold-lt);color:var(--navy)}
+.faq-filtre[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--cream)}
+.faq-compte{font-size:13px;color:var(--muted);margin:16px 0 10px}
+.faq-groupe-t{font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--gold);font-weight:700;margin:22px 0 9px}
+.faq-groupe-t:first-of-type{margin-top:4px}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);
+  margin-bottom:8px;padding:0;overflow:hidden;transition:border-color .15s}
+.faq-item summary::after{content:none}
+.faq-item:hover{border-color:var(--border-md)}
+.faq-item[open]{border-color:var(--gold-lt)}
+.faq-item summary{font-weight:600;color:var(--navy);font-size:15px;line-height:1.5;
+  list-style:none;display:flex;justify-content:space-between;align-items:flex-start;
+  gap:14px;cursor:pointer;padding:16px 19px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-q{flex:1 1 auto;min-width:0}
+.faq-item summary:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.faq-item .chev{flex:0 0 auto;color:var(--gold);font-size:19px;line-height:1;
+  transition:transform .18s;margin-top:1px}
+.faq-item[open] .chev{transform:rotate(45deg)}
+.faq-rep{padding:0 19px 17px;font-size:14.5px;color:var(--ink-60);line-height:1.72}
+.faq-rep a{color:var(--gold);text-decoration:underline;text-underline-offset:2px}
+.faq-rep b{color:var(--navy)}
+.faq-sur{background:var(--gold-bg);border-radius:3px;padding:0 1px;color:var(--navy);font-weight:600}
+.faq-rien{text-align:center;padding:34px 22px;background:var(--surface-2);
+  border-radius:var(--r-lg);color:var(--ink-60);font-size:14.5px;line-height:1.7}
+.faq-rien b{display:block;color:var(--navy);font-size:16px;margin-bottom:6px}
+.faq-rien[hidden]{display:none}
+@media(max-width:620px){
+  .faq-outil{padding-top:10px}
+  .faq-item summary{font-size:14.5px;padding:14px 16px;gap:10px}
+  .faq-rep{padding:0 16px 15px;font-size:14px}
+  .faq-filtres{gap:6px}
+  .faq-filtre{font-size:12.5px;padding:5px 11px}
+}
 
 /* ── WRAPPER APP ────────────────────────────────── */
 .app-wrapper { display: none; background: var(--white); min-height: 100vh; }
@@ -1573,6 +2000,51 @@ details.avis-note summary:focus-visible { outline: 2px solid var(--gold); outlin
     </div>
   </section>
 
+
+  <!-- ─────────────── CIVICUM EN UNE MINUTE ─────────────── -->
+  <section class="ac-video">
+    <div class="wrap">
+      <div class="ac-video-in">
+        <div>
+          <h2>Civicum en une minute</h2>
+          <p>Si vous préférez voir avant de lire : une minute pour comprendre ce que
+             contient la préparation et comment elle s'utilise.</p>
+          <ul>
+            <li>Les questions d'examen civique, par niveau et par thème</li>
+            <li>Le test qui situe votre français de A1 à C2</li>
+            <li>Les soixante chapitres de grammaire, A2 · B1 · B2</li>
+            <li>La préparation au TCF IRN B2 et les épreuves chronométrées</li>
+          </ul>
+          <a class="btn btn-primary" href="/test-gratuit.html">Commencer par le test gratuit</a>
+        </div>
+        <div class="ac-video-cadre">
+          <video controls preload="none" playsinline
+                 poster="/media/civicum-presentation.jpg"
+                 aria-label="Présentation de Civicum en une minute">
+            <source src="/media/civicum-presentation.mp4" type="video/mp4">
+            Votre navigateur ne peut pas lire cette vidéo.
+            <a href="/media/civicum-presentation.mp4">Télécharger la présentation</a>.
+          </video>
+          <div class="ac-video-leg">1 min · commentaire audio et sous-titres</div>
+          <details class="ac-video-trans">
+            <summary>Transcription</summary>
+            <ol>
+              <li>Vous préparez l'examen civique, ou le TCF&nbsp;?</li>
+              <li>Civicum réunit tout au même endroit&nbsp;: le civique, le français, et votre bilan.</li>
+              <li>Plus de 650 QCM d'examen civique, par niveau et par thème, avec un examen blanc chronométré.</li>
+              <li>Testez d'abord votre niveau de français, de A1 à C2, avec trois séries au format du TCF.</li>
+              <li>Puis travaillez la grammaire sur trois parcours&nbsp;: A2, B1 et B2, de vingt chapitres chacun.</li>
+              <li>Chaque chapitre&nbsp;: la règle, des exemples, un dialogue, des exercices corrigés tout de suite, et une production écrite.</li>
+              <li>Vous suivez votre progression, chapitre après chapitre.</li>
+              <li>Pour la naturalisation, préparez le TCF IRN B2, dans son format réel.</li>
+              <li>Compréhension orale, compréhension écrite&nbsp;: des épreuves chronométrées, au format du TCF.</li>
+              <li>Civicum. Rendez-vous sur civicum.fr</li>
+            </ol>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
   <!-- ─────────────── LA PRÉPARATION ─────────────── -->
   <section class="ac-prep">
     <div class="wrap">
@@ -2088,65 +2560,42 @@ Votre demande d'aide au logement a fait l'objet d'un examen attentif. Les élém
 <!-- ===== TAB : FAQ ===== -->
 <div id="tab-faq-tab" class="tab-content" style="display:none;">
   <section>
-    <div class="wrap" style="max-width:720px;">
+    <div class="wrap" style="max-width:760px;">
       <div class="eyebrow" style="margin-bottom:12px;">Questions fréquentes</div>
-      <h2 style="font-family:'Libre Caslon Display',serif;font-weight:400;font-size:clamp(24px,4vw,32px);margin-bottom:28px;color:var(--navy);">Tout ce que vous devez savoir</h2>
+      <h2 style="font-family:var(--serif);font-weight:400;font-size:clamp(24px,4vw,32px);margin-bottom:10px;color:var(--navy);">Une question sur le service&nbsp;?</h2>
+      <p style="color:var(--muted);font-size:15px;line-height:1.7;margin-bottom:6px;">
+        Tapez un mot — « remboursement », « audio », « grammaire » — ou parcourez les rubriques.
+      </p>
 
-      <div style="display:flex;flex-direction:column;gap:2px;">
-
-        <details style="background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;cursor:pointer;">
-          <summary style="font-weight:700;color:var(--navy);font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center;">
-            CIVICUM organise-t-il l'examen civique officiel ?
-            <span style="font-size:20px;color:var(--gold);">+</span>
-          </summary>
-          <p style="margin:12px 0 0;font-size:14px;color:#444;line-height:1.7;">Non. CIVICUM est un <b>service privé de préparation</b>. L'examen civique officiel est uniquement organisé par l'État, dans le cadre du Contrat d'Intégration Républicaine (CIR). Nous vous aidons à vous y préparer, mais nous ne l'organisons pas et ne sommes pas mandatés par l'administration.</p>
-        </details>
-
-        <details style="background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;cursor:pointer;margin-top:8px;">
-          <summary style="font-weight:700;color:var(--navy);font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center;">
-            CIVICUM délivre-t-il l'attestation officielle ?
-            <span style="font-size:20px;color:var(--gold);">+</span>
-          </summary>
-          <p style="margin:12px 0 0;font-size:14px;color:#444;line-height:1.7;">Non. Seul l'État peut délivrer l'attestation de réussite à l'examen civique. CIVICUM vous prépare à réussir cet examen, mais l'attestation officielle est remise par l'organisme agréé qui fait passer l'examen.</p>
-        </details>
-
-        <details style="background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;cursor:pointer;margin-top:8px;">
-          <summary style="font-weight:700;color:var(--navy);font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center;">
-            Que débloque l'abonnement ?
-            <span style="font-size:20px;color:var(--gold);">+</span>
-          </summary>
-          <p style="margin:12px 0 0;font-size:14px;color:#444;line-height:1.7;">L'abonnement donne accès à l'ensemble de la plateforme : les <b>cours structurés</b> par thématique, les <b>séries de questions</b> adaptées à votre niveau (CSP, Carte de résident, Naturalisation), l'<b>examen blanc chronométré</b> de 40 questions en 45 minutes, le jeu <b>Portraits & Symboles</b> et votre <b>tableau de bord</b> personnel.</p>
-        </details>
-
-        <details style="background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;cursor:pointer;margin-top:8px;">
-          <summary style="font-weight:700;color:var(--navy);font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center;">
-            Comment accéder à mon compte après paiement ?
-            <span style="font-size:20px;color:var(--gold);">+</span>
-          </summary>
-          <p style="margin:12px 0 0;font-size:14px;color:#444;line-height:1.7;">Votre accès est activé <b>immédiatement et automatiquement</b> après confirmation de votre paiement par Stripe. Pas besoin de nous contacter — retournez sur <b>civicum.fr</b>, connectez-vous avec votre e-mail et mot de passe, et vous accédez directement à la plateforme.</p>
-        </details>
-
-        <details style="background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;cursor:pointer;margin-top:8px;">
-          <summary style="font-weight:700;color:var(--navy);font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center;">
-            Puis-je être remboursé ?
-            <span style="font-size:20px;color:var(--gold);">+</span>
-          </summary>
-          <p style="margin:12px 0 0;font-size:14px;color:#444;line-height:1.7;">Conformément à la législation sur les services numériques, <b>aucun remboursement n'est accordé une fois l'accès activé</b>. En souscrivant un abonnement, vous acceptez que l'accès au service commence immédiatement et renoncez expressément à votre droit de rétractation. En cas d'erreur technique de notre part, contactez-nous à <b>contact@civicum.fr</b>.</p>
-        </details>
-
-        <details style="background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;cursor:pointer;margin-top:8px;">
-          <summary style="font-weight:700;color:var(--navy);font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center;">
-            Je n'arrive pas à me connecter, que faire ?
-            <span style="font-size:20px;color:var(--gold);">+</span>
-          </summary>
-          <p style="margin:12px 0 0;font-size:14px;color:#444;line-height:1.7;">Vérifiez d'abord que votre accès a bien été activé (vous devez avoir reçu une confirmation de notre part). Si oui, utilisez le lien <b>"Mot de passe oublié ?"</b> sur la page de connexion. Si le problème persiste, écrivez-nous à <b>contact@civicum.fr</b> ou appelez le <b>06 98 22 07 31</b> — nous vous aidons rapidement.</p>
-        </details>
-
+      <div class="faq-outil">
+        <div class="faq-champ">
+          <svg class="faq-loupe" viewBox="0 0 20 20" aria-hidden="true">
+            <circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="M13 13l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <input id="faq-recherche" type="search" autocomplete="off"
+                 placeholder="Chercher dans les questions…"
+                 aria-label="Chercher dans les questions fréquentes">
+          <button type="button" class="faq-vider" id="faq-vider" hidden
+                  aria-label="Effacer la recherche">&times;</button>
+        </div>
+        <div class="faq-filtres" id="faq-filtres" role="group" aria-label="Filtrer par rubrique"></div>
       </div>
 
-      <div style="margin-top:28px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 24px;text-align:center;">
-        <div style="font-weight:700;color:var(--navy);margin-bottom:8px;">Vous avez une autre question ?</div>
-        <div style="font-size:14px;color:var(--muted);margin-bottom:14px;">Notre équipe vous répond rapidement.</div>
+      <div class="faq-compte" id="faq-compte" aria-live="polite"></div>
+      <div id="faq-liste"></div>
+
+      <div class="faq-rien" id="faq-rien" hidden>
+        <b>Aucune question ne correspond</b>
+        Essayez un autre mot, ou posez-nous directement la question&nbsp;: nous répondons
+        sous 24&nbsp;heures ouvrées à <a href="mailto:contact@civicum.fr">contact@civicum.fr</a>.
+      </div>
+
+      <div style="margin-top:30px;background:var(--surface-2);border-radius:var(--r-lg);padding:22px 24px;text-align:center;">
+        <div style="font-weight:700;color:var(--navy);margin-bottom:6px;">Vous n'avez pas trouvé&nbsp;?</div>
+        <div style="font-size:14px;color:var(--muted);margin-bottom:15px;line-height:1.65;">
+          Écrivez-nous, ou appelez le 06&nbsp;98&nbsp;22&nbsp;07&nbsp;31.
+        </div>
         <a class="btn btn-primary" href="#" onclick="switchTab('contact-tab');return false;">Nous contacter</a>
       </div>
     </div>
@@ -3215,7 +3664,451 @@ function afficherPhaseEssai(){
   }
 }
 
-function demarrerPage(){ afficherTarifs(); afficherPhaseEssai(); }
+/* ══════════════════ FAQ ══════════════════ */
+/* ==================================================================
+   FAQ — questions fréquentes sur les services Civicum.
+
+   Une seule source : la rubrique visible, la recherche et les données
+   structurées sont toutes construites à partir de ce tableau.
+
+   Deux valeurs ne sont pas écrites en dur, pour qu'elles ne mentent
+   jamais le jour où l'offre change :
+     {TARIFS}  → remplacé par les formules réelles, lues dans PRIX
+     {FR}      → remplacé par le statut du français, lu dans FRANCAIS_INCLUS
+
+   Règle de contenu : cette FAQ parle des services Civicum. Les deux
+   seules entrées qui touchent à la procédure officielle le disent
+   clairement et renvoient vers la source publique.
+   ================================================================== */
+
+const FAQ_RUBRIQUES = [
+  { id: "service",    nom: "Le service" },
+  { id: "contenus",   nom: "Les contenus" },
+  { id: "abonnement", nom: "Abonnement et paiement" },
+  { id: "compte",     nom: "Mon compte" },
+  { id: "pratique",   nom: "Pratique" },
+  { id: "donnees",    nom: "Mes données" }
+];
+
+const FAQ_ITEMS = [
+
+  /* ---------------- Le service ---------------- */
+  {
+    cat: "service", top: true,
+    q: "Civicum organise-t-il l'examen civique officiel ?",
+    r: "Non. Civicum est un <b>service privé de préparation</b>. L'examen civique est organisé par l'État, dans le cadre du contrat d'intégration républicaine, et passé dans un centre agréé. Nous vous entraînons à le réussir, nous ne le faisons pas passer.",
+    cles: "officiel état cir agrément mandaté"
+  },
+  {
+    cat: "service", top: true,
+    q: "Civicum délivre-t-il l'attestation de réussite ?",
+    r: "Non. Seul l'État délivre l'attestation de réussite à l'examen civique, et seul France Éducation international délivre l'attestation du TCF. Ce que vous obtenez chez nous, c'est de l'entraînement et un suivi de votre progression — pas un titre opposable à l'administration.",
+    cles: "attestation diplôme certificat preuve justificatif"
+  },
+  {
+    cat: "service",
+    q: "Civicum est-il lié à l'administration ?",
+    r: "Non, en aucune façon. Civicum est une entreprise indépendante, sans mandat ni agrément de l'État. Les mentions légales complètes — raison sociale, SIRET, adresse — figurent dans les <a href=\"/cgu.html\">conditions générales</a>.",
+    cles: "préfecture ofii indépendant mentions légales siret partenaire"
+  },
+  {
+    cat: "service", top: true,
+    q: "Puis-je essayer avant de payer ?",
+    r: "Oui. Le <a href=\"/test-gratuit.html\">test gratuit</a> reprend les conditions de l'examen : 40 questions en 45 minutes. Il ne demande aucun compte, et le résultat détaillé par thématique vous est envoyé à la fin.",
+    cles: "gratuit essai démo tester avant découvrir"
+  },
+  {
+    cat: "service",
+    q: "À qui s'adresse Civicum ?",
+    r: "Aux personnes qui préparent une carte de séjour pluriannuelle, une carte de résident ou une naturalisation, et qui ont besoin de travailler l'examen civique, le français, ou les deux. Le contenu suppose que vous savez lire le français courant ; pour un niveau débutant, la formation accompagnée est plus adaptée.",
+    cles: "public débutant qui niveau requis"
+  },
+
+  /* ---------------- Les contenus ---------------- */
+  {
+    cat: "contenus", top: true,
+    q: "Que contient l'abonnement ?",
+    r: "Tout l'examen civique : les cours par thématique, les séries de questions adaptées à votre démarche, l'examen blanc chronométré, le jeu Portraits et Symboles et votre tableau de bord. {FR}",
+    cles: "inclus contenu accès tout quoi"
+  },
+  {
+    cat: "contenus",
+    q: "Comment les cours de l'examen civique sont-ils organisés ?",
+    r: "Par thématique — institutions, histoire, valeurs de la République, vie quotidienne — et par démarche. Vous choisissez d'abord votre situation (carte de séjour, carte de résident, naturalisation) et vous ne voyez que les questions qui la concernent.",
+    cles: "cours thématique chapitre plan programme csp résident naturalisation"
+  },
+  {
+    cat: "contenus",
+    q: "Qu'est-ce que l'examen blanc ?",
+    r: "La reproduction des conditions réelles : 40 questions tirées au sort, 45 minutes au chronomètre, et le seuil officiel de 32 bonnes réponses. À la fin, le détail de vos erreurs thématique par thématique.",
+    cles: "examen blanc simulation chronomètre 40 questions 45 minutes note seuil"
+  },
+  {
+    cat: "contenus",
+    q: "Qu'est-ce que « Portraits et Symboles » ?",
+    r: "Un exercice de reconnaissance : figures historiques, emblèmes, monuments, devises. C'est la partie de l'examen qui se joue à la mémoire visuelle, et celle qui se travaille le plus vite.",
+    cles: "portraits symboles jeu images mémoire figures emblèmes"
+  },
+  {
+    cat: "contenus",
+    q: "Vos questions sont-elles les vraies questions de l'examen ?",
+    r: "Non, et personne ne peut sérieusement le prétendre : la banque officielle n'est pas publique. Nos questions sont <b>écrites par nous</b>, au format de l'épreuve et sur le même programme. C'est le format et le programme qu'on reproduit, jamais les sujets.",
+    cles: "vraies questions officielles annales sujets banque authentiques"
+  },
+  {
+    cat: "contenus", top: true,
+    q: "Qu'est-ce que le test de niveau A1 → C2 ?",
+    r: "Trois séries au format des épreuves de compréhension du TCF Tout public : compréhension orale, structures de la langue, compréhension écrite. À la fin, une estimation de votre niveau, épreuve par épreuve, avec un corrigé commenté. C'est le bon point de départ si vous ne savez pas où vous en êtes.",
+    cles: "test niveau tcf tout public a1 c2 évaluation positionnement estimation"
+  },
+  {
+    cat: "contenus",
+    q: "Que contient le parcours de grammaire ?",
+    r: "Trois parcours — A2, B1 et B2 — de vingt chapitres chacun, soit soixante au total. Chaque chapitre demande environ vingt minutes : la règle avec son piège, sept exemples commentés, un dialogue lu à voix haute, des exercices corrigés immédiatement et un sujet d'expression écrite avec modèle.",
+    cles: "grammaire chapitres a2 b1 b2 exercices corrigés dialogues règles"
+  },
+  {
+    cat: "contenus",
+    q: "Quelle différence entre les grammaires A2, B1 et B2 ?",
+    r: "A2 pose les bases : présent, articles, quantité, comparaison, passé composé. B1 apprend à raconter et à relier : imparfait, futur, pronoms, relatifs, subjonctif, discours rapporté. B2 travaille la nuance et l'argumentation : subjonctif nuancé, voix passive, nominalisation, registres de langue, connecteurs. Vous pouvez passer de l'un à l'autre à tout moment.",
+    cles: "différence niveaux choisir lequel a2 b1 b2 progression"
+  },
+  {
+    cat: "contenus",
+    q: "Qu'est-ce que la préparation TCF IRN B2 ?",
+    r: "Le test exigé pour la naturalisation, dans son format réel : quatre épreuves, sans exercice de grammaire isolé. Documents d'entraînement originaux, corrigés commentés, et des tâches de production écrite et orale.",
+    cles: "tcf irn b2 naturalisation préparation épreuves production"
+  },
+  {
+    cat: "contenus",
+    q: "Les documents audio sont-ils de vrais sujets du TCF ?",
+    r: "Non. Le TCF est conçu et délivré par France Éducation international, et ses sujets ne sont pas reproductibles. Nos documents sont écrits par nous et respectent le format de l'épreuve : même typologie, même nombre d'items, même minutage.",
+    cles: "audio documents tcf authentiques officiels france éducation international format"
+  },
+  {
+    cat: "contenus",
+    q: "Proposez-vous une formation en présentiel ?",
+    r: "Oui, une journée intensive de préparation à l'examen civique à Paris, de 9h à 17h, en groupe de 4 à 10 personnes, à 80 €. Le détail et les prochaines dates sont dans la rubrique <a href=\"#\" onclick=\"switchTab('formation-tab');return false;\">Formations</a>.",
+    cles: "présentiel paris journée groupe formateur 80 euros sur place"
+  },
+  {
+    cat: "contenus",
+    q: "Proposez-vous un accompagnement individuel en français ?",
+    r: "Oui, un parcours FLE encadré de A1 à B2, construit sur les situations de la vie courante. Le volume d'heures dépend de votre niveau de départ, donc le tarif se fait sur devis après un entretien de positionnement. Écrivez-nous à <a href=\"mailto:contact@civicum.fr\">contact@civicum.fr</a>.",
+    cles: "fle accompagné individuel cours particulier devis positionnement formateur"
+  },
+  {
+    cat: "contenus",
+    q: "Le contenu est-il mis à jour ?",
+    r: "Oui. Les questions suivent les évolutions du programme officiel, et les parcours s'étoffent régulièrement. Les mises à jour sont comprises dans votre abonnement en cours, sans supplément.",
+    cles: "mise à jour nouveautés actualisation évolution ajout"
+  },
+
+  /* ---------------- Abonnement et paiement ---------------- */
+  {
+    cat: "abonnement", top: true,
+    q: "Combien coûte l'abonnement ?",
+    r: "{TARIFS} Les formules donnent accès au même contenu : seule la durée change.",
+    cles: "prix tarif coût combien euros formule abonnement payer"
+  },
+  {
+    cat: "abonnement", top: true,
+    q: "Y a-t-il une reconduction automatique ?",
+    r: "Non. C'est un <b>paiement unique</b> pour une durée déterminée. Rien n'est prélevé ensuite, et vous n'avez aucune résiliation à faire : à l'échéance, l'accès se ferme, simplement.",
+    cles: "reconduction tacite automatique résilier prélèvement mensuel engagement annuler"
+  },
+  {
+    cat: "abonnement",
+    q: "Quels moyens de paiement acceptez-vous ?",
+    r: "La carte bancaire, par l'intermédiaire de Stripe. Le paiement se fait sur la page sécurisée de Stripe : Civicum ne voit jamais votre numéro de carte et n'en conserve aucune trace.",
+    cles: "paiement carte bancaire stripe sécurisé paypal virement cb"
+  },
+  {
+    cat: "abonnement",
+    q: "Puis-je obtenir une facture ?",
+    r: "Oui. Écrivez-nous à <a href=\"mailto:contact@civicum.fr\">contact@civicum.fr</a> depuis l'adresse de votre compte, en précisant le nom à faire figurer dessus.",
+    cles: "facture reçu justificatif comptabilité note"
+  },
+  {
+    cat: "abonnement", top: true,
+    q: "Puis-je être remboursé ?",
+    r: "Non, une fois l'accès activé. En souscrivant, vous demandez que le service commence immédiatement et vous renoncez de ce fait à votre droit de rétractation, comme le permet le code de la consommation pour un contenu numérique. En cas d'erreur technique de notre part, écrivez-nous : nous régularisons. Le détail figure dans les <a href=\"/cgu.html\">conditions générales</a>.",
+    cles: "remboursement rétractation annuler erreur 14 jours rembourser"
+  },
+  {
+    cat: "abonnement",
+    q: "Que se passe-t-il à la fin de mon abonnement ?",
+    r: "L'accès au contenu se ferme à la date d'échéance. Votre compte et votre progression sont conservés : si vous reprenez un abonnement plus tard, vous retrouvez tout où vous l'aviez laissé.",
+    cles: "fin échéance expiration expiré terminé après perdre progression"
+  },
+  {
+    cat: "abonnement",
+    q: "Puis-je prolonger mon abonnement avant qu'il expire ?",
+    r: "Oui. Reprenez simplement une formule : la nouvelle durée s'ajoute à ce qu'il vous reste, elle ne le remplace pas.",
+    cles: "prolonger renouveler rallonger ajouter durée cumuler"
+  },
+
+  /* ---------------- Mon compte ---------------- */
+  {
+    cat: "compte",
+    q: "Comment créer un compte ?",
+    r: "Depuis le bouton « Créer mon compte », avec une adresse e-mail et un mot de passe. La création est gratuite et sans engagement : elle ne déclenche aucun paiement et ne donne pas accès au contenu tant que vous n'avez pas choisi une formule.",
+    cles: "créer compte inscription s'inscrire enregistrer email"
+  },
+  {
+    cat: "compte", top: true,
+    q: "J'ai payé mais je n'ai pas accès au contenu",
+    r: "L'activation est automatique dès que Stripe confirme le paiement. Si le contenu reste verrouillé, <b>déconnectez-vous puis reconnectez-vous</b> : c'est ce qui rafraîchit vos droits dans l'application. Si cela ne suffit pas, écrivez-nous à <a href=\"mailto:contact@civicum.fr\">contact@civicum.fr</a> avec l'adresse de votre compte — nous débloquons manuellement.",
+    cles: "payé pas accès verrouillé bloqué activation réservé abonnés verrou"
+  },
+  {
+    cat: "compte",
+    q: "J'ai oublié mon mot de passe",
+    r: "Utilisez le lien « Mot de passe oublié » sur la page de connexion : un message de réinitialisation part vers votre adresse. Pensez à regarder dans les courriers indésirables, c'est là qu'il atterrit le plus souvent.",
+    cles: "mot de passe oublié perdu réinitialiser connexion spam"
+  },
+  {
+    cat: "compte",
+    q: "Puis-je changer l'adresse e-mail de mon compte ?",
+    r: "Oui, écrivez-nous depuis l'adresse actuelle en indiquant la nouvelle. Nous faisons le changement sans que vous perdiez votre progression ni votre abonnement en cours.",
+    cles: "changer email adresse modifier compte identifiant"
+  },
+  {
+    cat: "compte",
+    q: "Puis-je utiliser mon compte sur plusieurs appareils ?",
+    r: "Oui, sur votre ordinateur, votre tablette et votre téléphone. Un compte correspond en revanche à une seule personne : le partage entre plusieurs utilisateurs n'est pas autorisé et peut entraîner la fermeture de l'accès.",
+    cles: "plusieurs appareils téléphone ordinateur partager compte famille simultané"
+  },
+  {
+    cat: "compte",
+    q: "Comment supprimer mon compte ?",
+    r: "Écrivez-nous à <a href=\"mailto:contact@civicum.fr\">contact@civicum.fr</a> depuis l'adresse concernée. La suppression est définitive et n'ouvre pas droit au remboursement d'un abonnement en cours.",
+    cles: "supprimer effacer fermer compte désinscrire partir"
+  },
+
+  /* ---------------- Pratique ---------------- */
+  {
+    cat: "pratique",
+    q: "Sur quels appareils cela fonctionne-t-il ?",
+    r: "Sur tout appareil doté d'un navigateur récent — ordinateur, tablette, téléphone. Il n'y a rien à installer : tout se passe sur le site.",
+    cles: "appareil application mobile installer navigateur téléphone tablette android iphone"
+  },
+  {
+    cat: "pratique",
+    q: "Je n'entends pas les dialogues ni les documents audio",
+    r: "Les voix sont produites par votre appareil lui-même, pas par un fichier téléchargé : si aucune voix française n'y est installée, le son ne part pas. Vérifiez d'abord le volume et le mode silencieux. Quand la lecture échoue, la <b>transcription s'affiche automatiquement</b> pour que l'exercice reste faisable.",
+    cles: "audio son écouter voix dialogue muet rien lecture synthèse vocale transcription"
+  },
+  {
+    cat: "pratique",
+    q: "Ma progression de grammaire a disparu",
+    r: "La progression des parcours de grammaire est enregistrée <b>dans le navigateur de l'appareil</b>. Elle ne suit donc pas d'un téléphone à un ordinateur, et elle est perdue si vous videz les données du navigateur ou si vous naviguez en mode privé. La progression de l'examen civique, elle, est attachée à votre compte et vous suit partout.",
+    cles: "progression perdue disparu chapitres cochés navigateur privé cache synchroniser"
+  },
+  {
+    cat: "pratique",
+    q: "Le contenu ne s'affiche pas alors que je suis abonné",
+    r: "Essayez dans cet ordre : déconnexion puis reconnexion, rechargement de la page, puis un autre navigateur. Si le message indique que votre accès a expiré alors que ce n'est pas le cas, écrivez-nous avec l'adresse de votre compte.",
+    cles: "ne s'affiche pas blanc erreur chargement bug problème technique"
+  },
+  {
+    cat: "pratique",
+    q: "Puis-je travailler hors connexion ?",
+    r: "Non. Le contenu est chargé à la demande, et une connexion est nécessaire pour y accéder comme pour enregistrer votre progression.",
+    cles: "hors ligne offline sans internet télécharger pdf imprimer"
+  },
+
+  /* ---------------- Mes données ---------------- */
+  {
+    cat: "donnees",
+    q: "Quelles données conservez-vous sur moi ?",
+    r: "Votre adresse e-mail, l'état de votre abonnement et votre progression. Les paiements sont traités par Stripe, qui conserve seul les données bancaires. Le détail figure dans les <a href=\"/cgu.html\">conditions générales</a>.",
+    cles: "données personnelles rgpd confidentialité vie privée conserver stocker"
+  },
+  {
+    cat: "donnees",
+    q: "Comment ne plus recevoir vos e-mails ?",
+    r: "Chaque message contient un lien de désinscription en bas. Vous pouvez aussi nous écrire : nous retirons votre adresse des envois tout en gardant votre compte actif.",
+    cles: "email désinscription newsletter relance spam arrêter messages"
+  },
+  {
+    cat: "donnees",
+    q: "Comment exercer mes droits sur mes données ?",
+    r: "Écrivez à <a href=\"mailto:contact@civicum.fr\">contact@civicum.fr</a> depuis l'adresse de votre compte pour demander l'accès, la rectification ou la suppression de vos données. Nous répondons dans un délai d'un mois.",
+    cles: "rgpd droits accès rectification suppression portabilité cnil"
+  },
+
+  /* -------- Ce qui ne dépend pas de nous, dit une fois -------- */
+  {
+    cat: "service",
+    q: "Quel niveau de français est exigé pour ma démarche ?",
+    r: "Depuis le 1<sup>er</sup> janvier 2026, le cadre général est : <b>A2</b> pour une première carte de séjour pluriannuelle, <b>B1</b> pour une première carte de résident, <b>B2</b> pour la naturalisation — en plus de l'examen civique. Votre situation personnelle peut comporter des exceptions que nous ne sommes pas en mesure d'apprécier : l'information qui fait foi est celle de <a href=\"https://www.service-public.fr\" target=\"_blank\" rel=\"noopener\">service-public.fr</a> et de l'administration qui instruit votre dossier.",
+    cles: "quel niveau exigé a2 b1 b2 démarche carte séjour résident naturalisation obligatoire loi"
+  },
+  {
+    cat: "service",
+    q: "Où et comment passer l'examen civique ou le TCF ?",
+    r: "Pas chez nous : nous préparons, nous ne faisons pas passer. L'examen civique se passe dans un centre agréé par l'État, le TCF dans un centre habilité par France Éducation international. Les listes de centres et les modalités d'inscription sont publiées par ces organismes.",
+    cles: "où passer inscrire centre session date réserver examen tcf agréé"
+  }
+];
+/* ---------- Rendu, recherche et filtres ---------- */
+
+/* Les tarifs et le statut du français ne sont jamais écrits en dur :
+   ils sont lus au moment du rendu, sur les mêmes variables que le reste
+   du site. Le jour où l'offre change, la FAQ change avec elle. */
+function faqSubstituer(texte){
+  const liste = CLES_PRIX.map((cle) => PRIX[cle].montant + " pour " + PRIX[cle].duree);
+  const tarifs = liste.slice(0, -1).join(", ") + " et " + liste[liste.length - 1] + ".";
+  const fr = FRANCAIS_INCLUS
+    ? "S'y ajoutent les contenus de français : le test de niveau A1 → C2, les trois parcours de grammaire et la préparation au TCF IRN B2."
+    : "Les contenus de français — test de niveau, grammaire, TCF IRN B2 — sont en <b>version de test</b> : ils sont ouverts à tous les abonnés pendant cette phase, sans être compris dans l'abonnement. Ils le seront dans la prochaine offre.";
+  return texte.replace("{TARIFS}", tarifs).replace("{FR}", fr);
+}
+
+/* Recherche insensible à la casse et aux accents : « resiliation »
+   doit trouver « résiliation », et « ECHEANCE » trouver « échéance ». */
+function faqNorm(t){
+  return String(t || "").toLowerCase()
+    .normalize("NFD").replace(/[̀-ͯ]/g, "")
+    .replace(/[’ʼ]/g, "'")
+    .replace(/\s+/g, " ").trim();
+}
+function faqSansBalises(t){ return String(t || "").replace(/<[^>]*>/g, " "); }
+function faqEch(t){
+  return String(t == null ? "" : t)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+/* Index construit une fois : question + réponse + mots-clés. */
+let FAQ_INDEX = null;
+function faqIndexer(){
+  if(FAQ_INDEX) return FAQ_INDEX;
+  FAQ_INDEX = FAQ_ITEMS.map((it, i) => ({
+    i: i,
+    item: it,
+    hq: faqNorm(it.q),
+    tout: faqNorm(it.q + " " + faqSansBalises(faqSubstituer(it.r)) + " " + (it.cles || ""))
+  }));
+  return FAQ_INDEX;
+}
+
+/* Surlignage des mots cherchés, dans la question seulement :
+   les réponses contiennent du HTML qu'on ne veut pas abîmer. */
+function faqSurligner(question, mots){
+  let sortie = faqEch(question);
+  if(!mots.length) return sortie;
+  const norm = faqNorm(question);
+  const zones = [];
+  mots.forEach((m) => {
+    let d = norm.indexOf(m);
+    while(d !== -1){ zones.push([d, d + m.length]); d = norm.indexOf(m, d + m.length); }
+  });
+  if(!zones.length) return sortie;
+  zones.sort((a, b) => a[0] - b[0]);
+  const fusion = [];
+  zones.forEach((z) => {
+    const p = fusion[fusion.length - 1];
+    if(p && z[0] <= p[1]) p[1] = Math.max(p[1], z[1]);
+    else fusion.push(z.slice());
+  });
+  /* La normalisation conserve le nombre de caractères : les positions
+     relevées sur la chaîne normalisée valent pour la chaîne d'origine. */
+  let res = "", pos = 0;
+  fusion.forEach(([d, f]) => {
+    res += faqEch(question.slice(pos, d)) + '<span class="faq-sur">' + faqEch(question.slice(d, f)) + '</span>';
+    pos = f;
+  });
+  return res + faqEch(question.slice(pos));
+}
+
+let faqRubrique = "tout";
+
+function faqRendre(){
+  const champ = document.getElementById("faq-recherche");
+  const liste = document.getElementById("faq-liste");
+  const compte = document.getElementById("faq-compte");
+  const rien = document.getElementById("faq-rien");
+  if(!liste) return;
+
+  const brut = champ ? champ.value : "";
+  const mots = faqNorm(brut).split(" ").filter((m) => m.length > 1);
+  const videur = document.getElementById("faq-vider");
+  if(videur) videur.hidden = !brut;
+
+  let trouves = faqIndexer();
+  if(faqRubrique !== "tout") trouves = trouves.filter((e) => e.item.cat === faqRubrique);
+  if(mots.length) trouves = trouves.filter((e) => mots.every((m) => e.tout.indexOf(m) !== -1));
+
+  if(!trouves.length){
+    liste.innerHTML = "";
+    compte.textContent = "";
+    rien.hidden = false;
+    return;
+  }
+  rien.hidden = true;
+
+  const carte = (e, ouvrir) =>
+    '<details class="faq-item"' + (ouvrir ? " open" : "") + '>' +
+      '<summary><span class="faq-q">' + faqSurligner(e.item.q, mots) + '</span>' +
+      '<span class="chev">+</span></summary>' +
+      '<div class="faq-rep">' + faqSubstituer(e.item.r) + '</div>' +
+    '</details>';
+
+  if(mots.length){
+    /* En recherche : une seule liste, les questions qui portent le mot
+       dans leur intitulé d'abord. */
+    const dans = (e) => mots.some((m) => e.hq.indexOf(m) !== -1) ? 0 : 1;
+    trouves.sort((a, b) => dans(a) - dans(b) || a.i - b.i);
+    liste.innerHTML = trouves.map((e) => carte(e, trouves.length === 1)).join("");
+    compte.textContent = trouves.length + (trouves.length > 1 ? " résultats" : " résultat")
+                       + ' pour « ' + brut.trim() + ' »';
+  } else {
+    /* Au repos : classées par rubrique, les plus demandées en tête. */
+    let html = "";
+    FAQ_RUBRIQUES.forEach((r) => {
+      const dedans = trouves.filter((e) => e.item.cat === r.id);
+      if(!dedans.length) return;
+      dedans.sort((a, b) => (b.item.top ? 1 : 0) - (a.item.top ? 1 : 0) || a.i - b.i);
+      html += '<div class="faq-groupe-t">' + faqEch(r.nom) + '</div>'
+            + dedans.map((e) => carte(e, false)).join("");
+    });
+    liste.innerHTML = html;
+    compte.textContent = trouves.length + " questions"
+      + (faqRubrique === "tout" ? ", classées par rubrique" : "");
+  }
+}
+
+function faqInitialiser(){
+  const filtres = document.getElementById("faq-filtres");
+  const champ = document.getElementById("faq-recherche");
+  if(!filtres || !champ) return;
+
+  filtres.innerHTML = [{ id: "tout", nom: "Tout" }].concat(FAQ_RUBRIQUES).map((r) =>
+    '<button type="button" class="faq-filtre" data-r="' + r.id + '" aria-pressed="' +
+    (r.id === "tout") + '">' + faqEch(r.nom) + '</button>').join("");
+
+  filtres.querySelectorAll(".faq-filtre").forEach((b) => {
+    b.addEventListener("click", () => {
+      faqRubrique = b.dataset.r;
+      filtres.querySelectorAll(".faq-filtre").forEach((x) =>
+        x.setAttribute("aria-pressed", x.dataset.r === faqRubrique ? "true" : "false"));
+      faqRendre();
+    });
+  });
+
+  champ.addEventListener("input", faqRendre);
+  champ.addEventListener("keydown", (e) => {
+    if(e.key === "Escape"){ champ.value = ""; faqRendre(); }
+  });
+  const videur = document.getElementById("faq-vider");
+  if(videur) videur.addEventListener("click", () => { champ.value = ""; champ.focus(); faqRendre(); });
+
+  faqRendre();
+}
+
+function demarrerPage(){ afficherTarifs(); afficherPhaseEssai(); faqInitialiser(); }
 
 if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", demarrerPage);
 else demarrerPage();
