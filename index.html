@@ -46,18 +46,43 @@
       "url": "https://civicum.fr",
       "name": "Civicum",
       "inLanguage": "fr",
-      "publisher": { "@id": "https://civicum.fr/#organisation" }
+      "publisher": {
+        "@id": "https://civicum.fr/#organisation"
+      }
     },
     {
       "@type": "Course",
       "name": "Préparation à l'examen civique français",
       "description": "Cours structurés par thématique, séries de questions par niveau (CSP, carte de résident, naturalisation) et examen blanc chronométré de 40 questions en 45 minutes.",
-      "provider": { "@id": "https://civicum.fr/#organisation" },
+      "provider": {
+        "@id": "https://civicum.fr/#organisation"
+      },
       "inLanguage": "fr",
       "offers": [
-        { "@type": "Offer", "name": "Accès 10 jours", "price": "10.00", "priceCurrency": "EUR", "category": "Abonnement", "url": "https://civicum.fr/" },
-        { "@type": "Offer", "name": "Accès 1 mois", "price": "20.00", "priceCurrency": "EUR", "category": "Abonnement", "url": "https://civicum.fr/" },
-        { "@type": "Offer", "name": "Full pack 6 mois", "price": "50.00", "priceCurrency": "EUR", "category": "Abonnement", "url": "https://civicum.fr/" }
+        {
+          "@type": "Offer",
+          "name": "Accès 10 jours",
+          "price": "10.00",
+          "priceCurrency": "EUR",
+          "category": "Abonnement",
+          "url": "https://civicum.fr/"
+        },
+        {
+          "@type": "Offer",
+          "name": "Accès 1 mois",
+          "price": "20.00",
+          "priceCurrency": "EUR",
+          "category": "Abonnement",
+          "url": "https://civicum.fr/"
+        },
+        {
+          "@type": "Offer",
+          "name": "Full pack 6 mois",
+          "price": "50.00",
+          "priceCurrency": "EUR",
+          "category": "Abonnement",
+          "url": "https://civicum.fr/"
+        }
       ],
       "hasCourseInstance": {
         "@type": "CourseInstance",
@@ -69,29 +94,44 @@
       "@type": "Course",
       "name": "Test de niveau de français A1 à C2 — format TCF Tout public",
       "description": "Trois séries d'entraînement au format des épreuves de compréhension du TCF Tout public : compréhension orale, maîtrise des structures de la langue, compréhension écrite, avec estimation du niveau CECRL.",
-      "provider": { "@id": "https://civicum.fr/#organisation" },
+      "provider": {
+        "@id": "https://civicum.fr/#organisation"
+      },
       "inLanguage": "fr",
       "url": "https://civicum.fr/tcf-tout-public.html",
-      "hasCourseInstance": { "@type": "CourseInstance", "courseMode": "online" }
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": "online"
+      }
     },
     {
       "@type": "Course",
       "name": "Préparation au TCF IRN niveau B2",
       "description": "Entraînement aux quatre épreuves du TCF IRN au niveau B2, exigé pour la naturalisation depuis le 1er janvier 2026.",
-      "provider": { "@id": "https://civicum.fr/#organisation" },
+      "provider": {
+        "@id": "https://civicum.fr/#organisation"
+      },
       "inLanguage": "fr",
       "url": "https://civicum.fr/tcf-b2.html",
-      "hasCourseInstance": { "@type": "CourseInstance", "courseMode": "online" }
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": "online"
+      }
     },
     {
       "@type": "Course",
       "name": "Formation de français langue étrangère (FLE) A1 à B2",
       "description": "Formation de français langue étrangère de A1 à B2, en ligne ou en petit groupe, avec entretien de positionnement et devis personnalisé.",
-      "provider": { "@id": "https://civicum.fr/#organisation" },
+      "provider": {
+        "@id": "https://civicum.fr/#organisation"
+      },
       "inLanguage": "fr",
       "hasCourseInstance": {
         "@type": "CourseInstance",
-        "courseMode": ["online", "onsite"]
+        "courseMode": [
+          "online",
+          "onsite"
+        ]
       }
     },
     {
@@ -375,7 +415,7 @@
           "name": "Quelles données conservez-vous sur moi ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Votre adresse e-mail, l'état de votre abonnement et votre progression. Les paiements sont traités par Stripe, qui conserve seul les données bancaires. Le détail figure dans les conditions générales."
+            "text": "Votre nom, votre adresse e-mail, votre numéro de téléphone, l'état de votre abonnement et votre progression. Le téléphone sert uniquement à vous joindre en cas de difficulté sur votre dossier, et n'est transmis à personne. Les paiements sont traités par Stripe, qui conserve seul les données bancaires. Le détail figure dans les conditions générales."
           }
         },
         {
@@ -411,6 +451,24 @@
           }
         }
       ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://civicum.fr/#presentation-video",
+      "name": "Civicum en une minute",
+      "description": "Présentation de la préparation Civicum : les questions d'examen civique par niveau et par thème, le test qui situe le français de A1 à C2, les soixante chapitres de grammaire A2, B1 et B2, et la préparation au TCF IRN B2.",
+      "transcript": "Vous préparez l'examen civique, ou le TCF ? Civicum réunit tout au même endroit : le civique, le français, et votre bilan. Plus de 650 QCM d'examen civique, par niveau et par thème, avec un examen blanc chronométré. Testez d'abord votre niveau de français, de A1 à C2, avec trois séries au format du TCF. Puis travaillez la grammaire sur trois parcours : A2, B1 et B2, de vingt chapitres chacun. Chaque chapitre : la règle, des exemples, un dialogue, des exercices corrigés tout de suite, et une production écrite. Vous suivez votre progression, chapitre après chapitre. Pour la naturalisation, préparez le TCF IRN B2, dans son format réel. Compréhension orale, compréhension écrite : des épreuves chronométrées, au format du TCF. Civicum. Rendez-vous sur civicum.fr",
+      "thumbnailUrl": "https://civicum.fr/media/civicum-presentation.jpg",
+      "contentUrl": "https://civicum.fr/media/civicum-presentation.mp4",
+      "uploadDate": "2026-11-26",
+      "duration": "PT59S",
+      "inLanguage": "fr",
+      "isFamilyFriendly": true,
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Civicum",
+        "url": "https://civicum.fr"
+      }
     }
   ]
 }
@@ -1092,6 +1150,66 @@ footer { background: var(--ink); color: rgba(250,249,246,.6); padding: 40px 0; f
 .foot-titre { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: rgba(250,249,246,.35); font-weight: 700; margin-bottom: 2px; }
 .foot-rubriques a { color: rgba(250,249,246,.55); font-size: 13px; transition: color .15s; }
 .foot-rubriques a:hover { color: var(--white); }
+
+/* ── CHOIX DE FORMULE APRÈS INSCRIPTION ─────────── */
+.fo-panneau{text-align:left}
+.fo-tete{font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.3;
+  color:var(--navy);margin-bottom:7px}
+.fo-intro{font-size:14px;line-height:1.6;color:var(--ink-60);margin-bottom:18px}
+.fo-filet{width:46px;height:3px;background:var(--gold);border-radius:2px;margin-bottom:16px}
+.choix-tarifs{display:flex;flex-direction:column;gap:9px}
+.fo-opt{display:flex;align-items:center;justify-content:space-between;gap:14px;
+  width:100%;text-align:left;background:var(--surface);border:1.5px solid var(--line-md);
+  border-radius:11px;padding:14px 16px;cursor:pointer;font:inherit;color:inherit;
+  transition:border-color .15s,background .15s,box-shadow .15s}
+.fo-opt:hover{border-color:var(--gold);background:var(--gold-bg)}
+.fo-opt:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.fo-opt.vedette{border-color:var(--gold);background:var(--gold-bg)}
+.fo-opt-n{display:block;font-weight:700;font-size:15px;color:var(--navy);
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.fo-opt-tag{font-size:10.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;
+  background:var(--navy);color:var(--cream);border-radius:999px;padding:3px 8px}
+.fo-opt-s{display:block;font-size:12.5px;color:var(--muted);line-height:1.45;margin-top:3px}
+.fo-opt-p{flex:0 0 auto;font-family:var(--serif);font-size:21px;color:var(--navy);
+  white-space:nowrap}
+.fo-rassure{font-size:12px;color:var(--muted);line-height:1.6;margin-top:15px;
+  padding-top:13px;border-top:1px solid var(--line)}
+.fo-avis{margin-top:15px;padding-top:14px;border-top:1px solid var(--line)}
+.fo-avis-t{font-size:12.5px;color:var(--ink-60);margin-bottom:9px}
+
+/* ── PRÉSENTATION VIDÉO ─────────────────────────── */
+.ac-video { background: var(--surface-2); border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line); }
+.ac-video-in { display: grid; grid-template-columns: 1fr auto; gap: 56px; align-items: center; }
+.ac-video h2 { font-family: var(--serif); font-weight: 400;
+  font-size: clamp(23px, 3.2vw, 33px); line-height: 1.18; margin: 0 0 14px; color: var(--navy); }
+.ac-video p { font-size: 15.5px; line-height: 1.72; color: var(--muted);
+  margin: 0 0 20px; max-width: 34em; }
+.ac-video ul { list-style: none; padding: 0; margin: 0 0 24px; }
+.ac-video li { position: relative; padding-left: 22px; font-size: 15px;
+  line-height: 1.6; color: var(--ink-60); margin-bottom: 9px; }
+.ac-video li:before { content: ''; position: absolute; left: 0; top: 9px;
+  width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
+.ac-video-cadre { width: 318px; max-width: 100%; }
+.ac-video-cadre video { display: block; width: 100%; aspect-ratio: 9 / 16;
+  border-radius: 18px; background: var(--navy); border: 1px solid var(--line-md);
+  box-shadow: 0 16px 48px rgba(15,27,45,.14); }
+.ac-video-leg { font-size: 12.5px; color: var(--muted); text-align: center;
+  margin-top: 11px; letter-spacing: .01em; }
+.ac-video-trans { margin-top: 12px; background: none; border: 0; padding: 0;
+  box-shadow: none; }
+.ac-video-trans:hover { box-shadow: none; }
+.ac-video-trans summary { font-size: 13px; color: var(--muted); font-weight: 500;
+  justify-content: center; gap: 7px; }
+.ac-video-trans summary::after { font-size: 15px; }
+.ac-video-trans ol { margin: 12px 0 0; padding-left: 20px; }
+.ac-video-trans li { font-size: 13.5px; line-height: 1.6; color: var(--ink-60);
+  margin-bottom: 7px; }
+@media (max-width: 860px) {
+  .ac-video-in { grid-template-columns: 1fr; gap: 30px; }
+  .ac-video-cadre { width: 290px; margin: 0 auto; }
+  .ac-video p, .ac-video ul { max-width: none; }
+}
 
 /* ── FAQ CHERCHABLE ──────────────────────────────── */
 .faq-outil{position:sticky;top:0;z-index:5;background:var(--surface-2);
@@ -1908,6 +2026,51 @@ details.avis-note summary:focus-visible { outline: 2px solid var(--gold); outlin
     </div>
   </section>
 
+
+  <!-- ─────────────── CIVICUM EN UNE MINUTE ─────────────── -->
+  <section class="ac-video">
+    <div class="wrap">
+      <div class="ac-video-in">
+        <div>
+          <h2>Civicum en une minute</h2>
+          <p>Si vous préférez voir avant de lire : une minute pour comprendre ce que
+             contient la préparation et comment elle s'utilise.</p>
+          <ul>
+            <li>Les questions d'examen civique, par niveau et par thème</li>
+            <li>Le test qui situe votre français de A1 à C2</li>
+            <li>Les soixante chapitres de grammaire, A2 · B1 · B2</li>
+            <li>La préparation au TCF IRN B2 et les épreuves chronométrées</li>
+          </ul>
+          <a class="btn btn-primary" href="/test-gratuit.html">Commencer par le test gratuit</a>
+        </div>
+        <div class="ac-video-cadre">
+          <video controls preload="none" playsinline
+                 poster="/media/civicum-presentation.jpg"
+                 aria-label="Présentation de Civicum en une minute">
+            <source src="/media/civicum-presentation.mp4" type="video/mp4">
+            Votre navigateur ne peut pas lire cette vidéo.
+            <a href="/media/civicum-presentation.mp4">Télécharger la présentation</a>.
+          </video>
+          <div class="ac-video-leg">1 min · commentaire audio et sous-titres</div>
+          <details class="ac-video-trans">
+            <summary>Transcription</summary>
+            <ol>
+              <li>Vous préparez l'examen civique, ou le TCF&nbsp;?</li>
+              <li>Civicum réunit tout au même endroit&nbsp;: le civique, le français, et votre bilan.</li>
+              <li>Plus de 650 QCM d'examen civique, par niveau et par thème, avec un examen blanc chronométré.</li>
+              <li>Testez d'abord votre niveau de français, de A1 à C2, avec trois séries au format du TCF.</li>
+              <li>Puis travaillez la grammaire sur trois parcours&nbsp;: A2, B1 et B2, de vingt chapitres chacun.</li>
+              <li>Chaque chapitre&nbsp;: la règle, des exemples, un dialogue, des exercices corrigés tout de suite, et une production écrite.</li>
+              <li>Vous suivez votre progression, chapitre après chapitre.</li>
+              <li>Pour la naturalisation, préparez le TCF IRN B2, dans son format réel.</li>
+              <li>Compréhension orale, compréhension écrite&nbsp;: des épreuves chronométrées, au format du TCF.</li>
+              <li>Civicum. Rendez-vous sur civicum.fr</li>
+            </ol>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
   <!-- ─────────────── LA PRÉPARATION ─────────────── -->
   <section class="ac-prep">
     <div class="wrap">
@@ -2879,7 +3042,7 @@ Votre demande d'aide au logement a fait l'objet d'un examen attentif. Les élém
   <section id="screen-gate" class="card">
     <div class="gate-icon">✦</div>
     <!-- Onglets connexion / inscription -->
-    <div style="display:flex;gap:0;margin-bottom:20px;border:1px solid var(--line);border-radius:7px;overflow:hidden;">
+    <div id="gate-tabs" style="display:flex;gap:0;margin-bottom:20px;border:1px solid var(--line);border-radius:7px;overflow:hidden;">
       <button class="auth-tab active" id="tab-login" onclick="switchAuthTab('login')" style="flex:1;padding:10px;background:var(--navy);color:var(--cream);border:none;cursor:pointer;font-weight:600;font-size:14px;">Connexion</button>
       <button class="auth-tab" id="tab-register" onclick="switchAuthTab('register')" style="flex:1;padding:10px;background:#fff;color:var(--navy);border:none;cursor:pointer;font-weight:600;font-size:14px;">Créer un compte</button>
     </div>
@@ -2900,6 +3063,8 @@ Votre demande d'aide au logement a fait l'objet d'un examen attentif. Les élém
       <div class="gate-label" style="margin-bottom:14px;">Créer votre compte Civicum</div>
       <input type="text" id="reg-nom" placeholder="Votre nom complet" style="width:100%;padding:12px;border:1.5px solid var(--line);border-radius:6px;font-size:15px;margin-bottom:10px;">
       <input type="email" id="reg-email" placeholder="Adresse e-mail" autocomplete="email" style="width:100%;padding:12px;border:1.5px solid var(--line);border-radius:6px;font-size:15px;margin-bottom:10px;">
+      <input type="tel" id="reg-tel" placeholder="Téléphone" autocomplete="tel" inputmode="tel" style="width:100%;padding:12px;border:1.5px solid var(--line);border-radius:6px;font-size:15px;margin-bottom:4px;">
+      <p style="font-size:11.5px;color:var(--muted);margin:0 0 10px;line-height:1.5;">Pour vous joindre si un problème bloque votre dossier. Jamais communiqué à un tiers.</p>
       <input type="password" id="reg-pwd" placeholder="Choisir un mot de passe (min. 6 caractères)" autocomplete="new-password" style="width:100%;padding:12px;border:1.5px solid var(--line);border-radius:6px;font-size:15px;margin-bottom:12px;">
       <button class="btn btn-primary" id="btn-register" style="width:100%;justify-content:center;">Créer mon compte</button>
       <p style="font-size:12px;color:var(--muted);margin-top:10px;text-align:center;">En créant un compte, vous acceptez les conditions d'utilisation de Civicum.</p>
@@ -2916,7 +3081,7 @@ Votre demande d'aide au logement a fait l'objet d'un examen attentif. Les élém
     </div>
 
     <div class="gate-error" id="gate-error" style="margin-top:12px;"></div>
-    <div id="gate-success" style="font-size:13px;color:var(--green);text-align:center;margin-top:10px;display:none;"></div>
+    <div id="gate-success" style="display:none;"></div>
   </section>
 
   <!-- ══ ENTRÉE DE L'APPLICATION : deux pièces, rien d'autre ══ -->
@@ -3280,6 +3445,7 @@ function clearGateError(){ gateError.classList.remove('show'); gateError.textCon
 function setGateSuccess(msg){ if(gateSuccess){gateSuccess.textContent=msg;gateSuccess.style.display='block';} clearGateError(); }
 
 function switchAuthTab(tab){
+  reinitialiserGate();
   document.getElementById('auth-login').style.display = tab==='login' ? 'block':'none';
   document.getElementById('auth-register').style.display = tab==='register' ? 'block':'none';
   document.getElementById('auth-forgot').style.display = tab==='forgot' ? 'block':'none';
@@ -3325,12 +3491,46 @@ async function tryLogin(){
 }
 
 /* Inscription */
+/* Le téléphone est-il obligatoire à l'inscription ?
+   true  = champ requis (vous récupérez le numéro de tout le monde)
+   false = champ facultatif (moins de friction au moment de s'inscrire) */
+const TEL_OBLIGATOIRE = true;
+
+/* Accepte les numéros français (06…, +33 6…, 0033 6…) et les numéros
+   étrangers au format international. Renvoie le numéro normalisé, ou
+   null si la saisie n'est pas exploitable. */
+function normaliserTelephone(saisie){
+  const brut = String(saisie || "").trim();
+  if(!brut) return "";
+  // On ne garde que les chiffres et un éventuel + de tête.
+  let t = brut.replace(/[\s.\-()\/]/g, "");
+  if(/^00/.test(t)) t = "+" + t.slice(2);
+  if(!/^\+?\d+$/.test(t)) return null;
+
+  if(/^\+33\d{9}$/.test(t)) return t;                    // +33612345678
+  if(/^0\d{9}$/.test(t)) return "+33" + t.slice(1);        // 0612345678
+  if(/^\+\d{8,15}$/.test(t)) return t;                    // étranger
+  return null;
+}
+
 async function tryRegister(){
   if(!window._fbAuth){ setGateError('Service non disponible. Rechargez la page.'); return; }
   const nom = document.getElementById('reg-nom').value.trim();
   const email = document.getElementById('reg-email').value.trim();
+  const telSaisi = document.getElementById('reg-tel').value;
   const pwd = document.getElementById('reg-pwd').value;
   if(!nom||!email||!pwd){ setGateError('Remplissez tous les champs.'); return; }
+  if(TEL_OBLIGATOIRE && !telSaisi.trim()){
+    setGateError('Indiquez un numéro de téléphone.');
+    document.getElementById('reg-tel').focus();
+    return;
+  }
+  const telephone = normaliserTelephone(telSaisi);
+  if(telephone === null){
+    setGateError('Ce numéro de téléphone ne semble pas valide. Exemple : 06 12 34 56 78');
+    document.getElementById('reg-tel').focus();
+    return;
+  }
   clearGateError();
   const btn = document.getElementById('btn-register');
   btn.disabled=true; btn.textContent='Création…';
@@ -3340,22 +3540,18 @@ async function tryRegister(){
     /* Enregistrer le profil dans Firestore */
     if(window._fbDb){
       await window._fbSetDoc(window._fbDoc(window._fbDb,'users',cred.user.uid),{
-        nom, email, createdAt: window._fbTimestamp(), formule:'', actif:false
+        nom, email, telephone, createdAt: window._fbTimestamp(), formule:'', actif:false
       });
     }
     // S'assurer que payer() peut utiliser l'utilisateur tout de suite, sans attendre l'écouteur onAuthStateChanged
     window._fbCurrentUser = cred.user;
     // Afficher directement les boutons de paiement Stripe
     document.getElementById('gate-error').classList.remove('show');
-    document.getElementById('gate-success').style.display = 'block';
-    document.getElementById('gate-success').innerHTML = `
-      <div style="text-align:left;background:#f0f7f3;border:1.5px solid #2e7d52;border-radius:10px;padding:16px;font-size:13px;line-height:1.8;">
-        <div style="font-weight:700;color:#2e7d52;font-size:15px;margin-bottom:10px;">✅ Compte créé avec succès !</div>
-        <div style="color:#333;margin-bottom:14px;">Choisissez votre formule pour activer votre accès (paiement sécurisé par carte) :</div>
-        <div style="display:flex;flex-direction:column;gap:8px;">
-          <div class="choix-tarifs" data-etoile="non"></div>
-        </div>
-      </div>`;
+    montrerFormules({
+      titre: 'Votre compte est créé' + (nom ? ', ' + nom.split(' ')[0] : '') + '.',
+      intro: 'Il ne reste qu\'une étape : choisissez la durée qui vous convient. ' +
+             'Votre accès s\'ouvre dès le paiement validé.'
+    });
   } catch(e){
     setGateError(fbErrMsg(e.code));
   } finally { btn.disabled=false; btn.textContent='Créer mon compte'; }
@@ -3431,17 +3627,71 @@ const CLES_PRIX = ["decouverte", "mois", "pack"];
    page — à la création d'un compte, par exemple. Le rendu des boutons doit
    donc pouvoir être rejoué, sans quoi la zone reste vide. */
 function remplirChoixTarifs(){
-  const insec = (s) => String(s).replace(/ /g, "&nbsp;");
+  const insec = (t) => String(t).replace(/ /g, "&nbsp;");
+  const ech = (t) => String(t == null ? "" : t)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   document.querySelectorAll(".choix-tarifs").forEach((zone) => {
-    const etoile = zone.dataset.etoile === "oui";
     zone.innerHTML = CLES_PRIX.map((cle) => {
       const p = PRIX[cle];
       const vedette = cle === "mois";
-      return '<button class="btn ' + (vedette ? "btn-gold" : "btn-ghost") + '" ' +
-        'style="width:100%;justify-content:center;" onclick="payer(PRIX.' + cle + '.id)">' +
-        p.nom + ' — ' + insec(p.montant) + (vedette && etoile ? " \u2b50" : "") + '</button>';
+      /* Au moment de décider, un bouton nu ne dit rien : on montre la durée,
+         ce que la formule contient et son prix, et on signale la plus choisie. */
+      return '<button type="button" class="fo-opt' + (vedette ? " vedette" : "") + '" ' +
+        'onclick="payer(PRIX.' + cle + '.id)">' +
+          '<span>' +
+            '<span class="fo-opt-n">' + ech(p.nom) +
+              (p.tag ? '<span class="fo-opt-tag">' + ech(p.tag) + '</span>' : "") +
+            '</span>' +
+            (p.sous ? '<span class="fo-opt-s">' + ech(p.sous) + '</span>' : "") +
+          '</span>' +
+          '<span class="fo-opt-p">' + insec(ech(p.montant)) + '</span>' +
+        '</button>';
     }).join("");
   });
+}
+
+/* Un seul panneau pour les deux moments où l'on propose une formule :
+   juste après l'inscription, et à la reconnexion d'un compte non payé.
+   Il masque les formulaires : à cet instant, le choix doit être la seule
+   chose à l'écran. */
+function montrerFormules({ titre, intro, expire = false } = {}){
+  ["gate-tabs", "auth-login", "auth-register", "auth-forgot"].forEach((id) => {
+    const el = document.getElementById(id);
+    if(el) el.style.display = "none";
+  });
+  const icone = document.querySelector("#screen-gate .gate-icon");
+  if(icone) icone.style.display = "none";
+
+  const zone = document.getElementById("gate-success");
+  if(!zone) return;
+  zone.style.display = "block";
+  zone.innerHTML =
+    '<div class="fo-panneau">' +
+      '<div class="fo-filet"></div>' +
+      '<div class="fo-tete">' + titre + '</div>' +
+      '<div class="fo-intro">' + intro + '</div>' +
+      '<div class="choix-tarifs"></div>' +
+      '<div class="fo-rassure">Paiement sécurisé par Stripe. Accès ouvert immédiatement. ' +
+        'Paiement unique, sans reconduction automatique.</div>' +
+      (expire
+        ? '<div class="fo-avis"><div class="fo-avis-t">Vous ne souhaitez pas renouveler ? ' +
+          'Votre retour nous est utile.</div>' +
+          '<button class="btn btn-ghost" onclick="ouvrirAvis()" ' +
+          'style="width:100%;justify-content:center;font-size:13.5px;padding:11px;">' +
+          'Donner mon avis sur Civicum</button></div>'
+        : "") +
+    '</div>';
+  remplirChoixTarifs();        /* la zone vient d'être créée : il faut la remplir */
+}
+
+/* Retour à l'état « formulaires » : appelé dès qu'un onglet est affiché. */
+function reinitialiserGate(){
+  const zone = document.getElementById("gate-success");
+  if(zone){ zone.style.display = "none"; zone.innerHTML = ""; }
+  const onglets = document.getElementById("gate-tabs");
+  if(onglets) onglets.style.display = "flex";
+  const icone = document.querySelector("#screen-gate .gate-icon");
+  if(icone) icone.style.display = "";
 }
 
 function afficherTarifs(){
@@ -3785,7 +4035,7 @@ const FAQ_ITEMS = [
   {
     cat: "donnees",
     q: "Quelles données conservez-vous sur moi ?",
-    r: "Votre adresse e-mail, l'état de votre abonnement et votre progression. Les paiements sont traités par Stripe, qui conserve seul les données bancaires. Le détail figure dans les <a href=\"/cgu.html\">conditions générales</a>.",
+    r: "Votre nom, votre adresse e-mail, votre numéro de téléphone, l'état de votre abonnement et votre progression. Le téléphone sert uniquement à vous joindre en cas de difficulté sur votre dossier, et n'est transmis à personne. Les paiements sont traités par Stripe, qui conserve seul les données bancaires. Le détail figure dans les <a href=\"/cgu.html\">conditions générales</a>.",
     cles: "données personnelles rgpd confidentialité vie privée conserver stocker"
   },
   {
@@ -4061,22 +4311,19 @@ async function onUserConnected(user){
     // Compte créé mais pas encore payé → afficher les boutons de paiement
     window._fbCurrentUser = user;
     clearGateError();
-    document.getElementById('gate-success').style.display = 'block';
-    document.getElementById('gate-success').innerHTML = `
-      <div style="text-align:left;background:#f0f7f3;border:1.5px solid #2e7d52;border-radius:10px;padding:16px;font-size:13px;line-height:1.8;">
-        <div style="font-weight:700;color:#2e7d52;font-size:15px;margin-bottom:10px;">${abonnementExpire ? '⏳ Votre accès est arrivé à échéance' : `👋 Bienvenue ${nom || ''} !`}</div>
-        <div style="color:#333;margin-bottom:14px;">${abonnementExpire ? 'Votre progression est conservée. Choisissez une formule pour reprendre là où vous en étiez :' : 'Votre compte est créé. Choisissez votre formule pour activer votre accès immédiatement :'}</div>
-        <div style="display:flex;flex-direction:column;gap:8px;">
-          <div class="choix-tarifs" data-etoile="oui"></div>
-        </div>
-        <div style="margin-top:12px;font-size:12px;color:#666;">Paiement sécurisé par Stripe. Accès activé immédiatement après paiement.</div>
-        ${abonnementExpire ? '<div style="margin-top:16px;padding-top:14px;border-top:1px solid rgba(46,125,82,.2);"><div style="font-size:12.5px;color:#555;margin-bottom:8px;">Vous ne souhaitez pas renouveler ? Votre retour nous est utile.</div><button class="btn btn-ghost" onclick="ouvrirAvis()" style="width:100%;justify-content:center;font-size:13.5px;padding:11px;">Donner mon avis sur Civicum</button></div>' : ''}
-      </div>`;
-    remplirChoixTarifs();   /* la zone vient d'être créée : il faut la remplir */
+    const prenom = (nom || '').trim().split(' ')[0];
+    montrerFormules({
+      titre: abonnementExpire
+        ? 'Votre accès est arrivé à échéance'
+        : 'Bienvenue' + (prenom ? ', ' + prenom : '') + '.',
+      intro: abonnementExpire
+        ? 'Votre progression est conservée. Choisissez une formule pour reprendre exactement là où vous en étiez.'
+        : 'Votre compte est prêt. Choisissez la durée qui vous convient : votre accès s\'ouvre dès le paiement validé.',
+      expire: abonnementExpire
+    });
     ouvrirAcces(false);
     show('screen-gate');
-    switchAuthTab('login');
-    return;
+    return;                 /* pas de switchAuthTab ici : il réafficherait les formulaires */
   }
 
   /* Générer et enregistrer un token de session unique */
